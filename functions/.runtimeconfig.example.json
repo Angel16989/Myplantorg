@@ -1,0 +1,14 @@
+{
+  "openai": {
+    "key": "YOUR_OPENAI_KEY",
+    "model": "gpt-4o",
+    "detail_model": "gpt-4o",
+    "image_model": "gpt-image-1"
+  },
+  "unsplash": {
+    "key": "YOUR_UNSPLASH_KEY"
+  },
+  "plantnet": {
+    "key": "YOUR_PLANTNET_KEY"
+  }
+}

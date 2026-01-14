@@ -1,0 +1,22 @@
+{
+  "name": "PlantCarePal",
+  "short_name": "PlantCarePal",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f2ea",
+  "theme_color": "#2f5c3a",
+  "description": "Track plant care, weekly watering, and personalized care guides.",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/icons/icon-maskable.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
